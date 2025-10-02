@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "RX/faJvElRQ=",
+  "success": true,
+  "projectFilePath": "/Users/guldbaek/4. Semester/Modul2/Modul2/Modul2.csproj",
+  "expectedPackageFiles": [
+    "/Users/guldbaek/.nuget/packages/microsoft.aspnetcore.openapi/9.0.9/microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "/Users/guldbaek/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
